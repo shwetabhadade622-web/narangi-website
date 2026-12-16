@@ -48,9 +48,9 @@ export default function Hero() {
             style={{ animationDelay: '100ms' }}
             className="mt-5 font-display text-5xl font-bold leading-[1.05] text-forest md:text-6xl lg:text-7xl"
           >
-            Nagpur,{' '}
+           Discover Nagpur,{' '}
             <span className="relative inline-block text-orange-deep">
-              one orange
+              one experience
               <svg
                 className="absolute -bottom-1 left-0 h-3 w-full md:-bottom-2"
                 viewBox="0 0 200 12"
